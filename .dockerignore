@@ -1,0 +1,6 @@
+.tools/
+ui/node_modules/
+node_modules/
+*.db
+*.db-shm
+*.db-wal

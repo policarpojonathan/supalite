@@ -1,0 +1,14 @@
+services:
+  supalite-addon:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: supalite:latest
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./data:/app/data
+    environment:
+      - ADMIN_PASSWORD=admin
+      - ENABLE_REST_API=true
+      - DB_PATH=/app/data/database.db
